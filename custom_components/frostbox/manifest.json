@@ -1,0 +1,14 @@
+{
+  "domain": "frostbox",
+  "name": "FrostBox",
+  "categories": ["productivity_information.shopping_groceries"],
+  "codeowners": ["@Danish-Dynamite"],
+  "config_flow": true,
+  "connectivity": ["cloud"],
+  "dependencies": ["frontend", "http", "websocket_api"],
+  "documentation": "https://github.com/Danish-Dynamite/FrostBox-Home-Assistant",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/Danish-Dynamite/FrostBox-Home-Assistant/issues",
+  "version": "1.0.0"
+}

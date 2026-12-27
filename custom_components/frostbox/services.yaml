@@ -1,0 +1,84 @@
+add_inventory:
+  name: Læg vare på lager
+  description: Gem en vare i FrostBox og returnér den bekræftede beholdning.
+  fields:
+    config_entry_id:
+      name: FrostBox-forbindelse
+      selector:
+        config_entry:
+          integration: frostbox
+    location_id:
+      name: Placerings-id
+      required: true
+      selector:
+        text:
+    name:
+      name: Varenavn
+      selector:
+        text:
+    product_id:
+      name: Produkt-id
+      selector:
+        text:
+    quantity:
+      name: Mængde
+      required: true
+      selector:
+        number:
+          min: 0.001
+          max: 1000000000
+          step: 0.001
+          mode: box
+    unit:
+      name: Enhed
+      selector:
+        text:
+    best_before:
+      name: Bedst før
+      selector:
+        date:
+    frozen_on:
+      name: Indfrysningsdato
+      selector:
+        date:
+    request_id:
+      name: Forespørgsels-id
+      selector:
+        text:
+remove_inventory:
+  name: Tag vare fra lager
+  description: Træk en mængde fra en konkret FrostBox-varelinje.
+  fields:
+    config_entry_id:
+      name: FrostBox-forbindelse
+      selector:
+        config_entry:
+          integration: frostbox
+    item_id:
+      name: Vare-id
+      required: true
+      selector:
+        text:
+    version:
+      name: Senest viste version
+      required: true
+      selector:
+        text:
+    quantity:
+      name: Mængde
+      required: true
+      selector:
+        number:
+          min: 0.001
+          max: 1000000000
+          step: 0.001
+          mode: box
+    reason:
+      name: Årsag
+      required: true
+      selector:
+        text:
+    request_id:
+      name: Forespørgsels-id
+      selector:
+        text:

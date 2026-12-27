@@ -1,0 +1,26 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Forbind FrostBox",
+        "description": "Kopiér API-adressen og forbindelsesnøglen fra Konto → Integrationer i FrostBox.",
+        "data": {"url": "API-adresse", "api_token": "Forbindelsesnøgle"}
+      },
+      "reauth_confirm": {
+        "title": "Forbind FrostBox igen",
+        "description": "Opret en ny nøgle til samme husstand i FrostBox.",
+        "data": {"url": "API-adresse", "api_token": "Ny forbindelsesnøgle"}
+      }
+    },
+    "error": {
+      "invalid_auth": "FrostBox afviste forbindelsesnøglen.",
+      "invalid_url": "Indtast FrostBox-adressen fra appen.",
+      "cannot_connect": "Kunne ikke forbinde til FrostBox."
+    },
+    "abort": {
+      "already_configured": "FrostBox-husstanden er allerede tilsluttet.",
+      "reauth_successful": "FrostBox er tilsluttet igen.",
+      "wrong_account": "Brug en nøgle fra den husstand, der er tilsluttet."
+    }
+  }
+}

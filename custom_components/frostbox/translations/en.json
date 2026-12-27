@@ -1,0 +1,26 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to FrostBox",
+        "description": "Copy the API URL and connection key from Account → Integrations in FrostBox.",
+        "data": {"url": "API URL", "api_token": "Connection key"}
+      },
+      "reauth_confirm": {
+        "title": "Reconnect to FrostBox",
+        "description": "Generate a new key for the same household in FrostBox.",
+        "data": {"url": "API URL", "api_token": "New connection key"}
+      }
+    },
+    "error": {
+      "invalid_auth": "FrostBox rejected the connection key.",
+      "invalid_url": "Enter the FrostBox Firebase URL shown in the app.",
+      "cannot_connect": "Could not connect to FrostBox."
+    },
+    "abort": {
+      "already_configured": "This FrostBox household is already configured.",
+      "reauth_successful": "FrostBox has been reconnected.",
+      "wrong_account": "Use a key from the configured FrostBox household."
+    }
+  }
+}
