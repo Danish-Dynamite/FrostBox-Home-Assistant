@@ -1,5 +1,7 @@
 # FrostBox til Home Assistant
 
+![FrostBox-logo](https://raw.githubusercontent.com/Danish-Dynamite/FrostBox-Home-Assistant/v1.0.1/custom_components/frostbox/brand/logo.png)
+
 FrostBox er datakilden for fryser, skab, køleskab og indkøb. Home Assistant henter via et udgående HTTPS-kald hvert minut og genindlæser efter gemte ændringer.
 
 ## Installation
